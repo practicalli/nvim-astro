@@ -63,6 +63,9 @@ return {
   {
     "folke/snacks.nvim",
     opts = {
+      -- explorer = {
+      -- replace_netrw = true, -- Replace netrw with the snacks explorer
+      -- },
       dashboard = {
         preset = {
           -- customize the dashboard header
@@ -89,8 +92,6 @@ return {
     },
   },
   -- ------------------------------------------
-
-  { "nvim-neo-tree/neo-tree.nvim", enabled = false },
 
   -- ------------------------------------------
   -- Editor tools
@@ -210,7 +211,7 @@ return {
           ["[b"] = { function() require("astrocore.buffer").nav(-vim.v.count1) end, desc = "Previous buffer" },
 
           -- snacks file explorer
-          ["<Leader>e"] = { "<cmd>lua Snacks.picker.explorer()<cr>", desc = "Snacks Explorer" },
+          ["<Leader>E"] = { "<cmd>lua Snacks.picker.explorer()<cr>", desc = "Snacks Explorer" },
 
           -- Save prompting for file name
           ["<Leader>W"] = { ":write ", desc = "Save as file" },

@@ -15,6 +15,7 @@
 - ci(megalinter): 🔧 change lychee exclude patterns to include zensical config
 - feat(template): 🔧 update to AstroNvim 7 from latest template
 - feat(practicalli): 🔧 remove visual-multi plugin
+- feat(practicalli): 🔧 switch back to neo-tree file explorer default
 
 
 # 2026-08-05
