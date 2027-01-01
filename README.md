@@ -15,13 +15,12 @@
 
 ## Overview
 
-A lazy loading feature rich configuration for [Neovim 0.12.x](https://neovim.org/). The config provides common development tooling, including an effective Clojure REPL workflow.
+A lazy loading feature rich configuration for [Neovim 0.13.x](https://neovim.org/) (and 0.12). The config provides common development tooling, including an effective Clojure REPL workflow via Conjure and nvim-parinfer/nvim-paredit.
 
 - Neogit Git client
 - Grug-far search and replace
 
-
-This configuration is built upon [AstroNvim version 6](https://github.com/AstroNvim/AstroNvim), extending the AstroNvim v6 template with valuable plugins, options and key mappings.
+This configuration is built upon [AstroNvim version 7](https://github.com/AstroNvim/AstroNvim), extending the AstroNvim v7 template with valuable plugins, options and key mappings.
 
 [Practicalli Neovim](https://practical.li/neovim/) describes the Clojure REPL workflow, rich Git and GitHub clients and easy management of plugins and tools using this configuration.
 
