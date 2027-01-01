@@ -14,6 +14,7 @@
 - refactor(snippets): ♻️ rename mkdocs name and prefix to zensical
 - ci(megalinter): 🔧 change lychee exclude patterns to include zensical config
 - feat(template): 🔧 update to AstroNvim 7 from latest template
+- feat(practicalli): 🔧 remove visual-multi plugin
 
 
 # 2026-08-05

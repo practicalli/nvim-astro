@@ -169,9 +169,6 @@ return {
           loaded_perl_provider = 0,
           loaded_ruby_provider = 0,
 
-          -- Leader key for Visual-Multi Cursors (Multiple Cursors)
-          VM_leader = "gm", -- Visual Multi Leader (multiple cursors - user plugin)
-
           -- Conjure plugin overrides
           -- comment pattern for eval to comment command
           ["conjure#eval#comment_prefix"] = ";; ",
@@ -204,9 +201,6 @@ return {
           -- normal mode key bindings
           -- setting a mapping to false will disable it
           -- ["<esc>"] = false,
-
-          -- whick-key sub-menu for Visual-Multi Cursors (Multiple Cursors)
-          ["gm"] = { name = "Multiple Cursors" },
 
           -- Toggle last open buffer
           ["<Leader><tab>"] = { "<cmd>b#<cr>", desc = "Previous tab" },
