@@ -1,5 +1,7 @@
 # Unreleased
 
+# 2027-01-01
+
 ## Added
 
 - feat(practicalli): 🔧 key mapping git status for current file
