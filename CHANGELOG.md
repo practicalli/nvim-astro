@@ -13,6 +13,7 @@
 - feat(community): 🔧 switch to `"astrocommunity.git.diffview-plus-nvim"`
 - refactor(snippets): ♻️ rename mkdocs name and prefix to zensical
 - ci(megalinter): 🔧 change lychee exclude patterns to include zensical config
+- feat(template): 🔧 update to AstroNvim 7 from latest template
 
 
 # 2026-08-05
